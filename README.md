@@ -132,6 +132,10 @@ npm run check
 dependencies. `npm run package` builds the VSIX, and `npm run preflight` runs both. Press `F5` in VS
 Code to launch an Extension Development Host.
 
+## Related projects
+
+To use Chutes models inside VS Code chat, see the [Chutes AI Provider for GitHub Copilot Chat](https://github.com/TheStreamCode/chutes-model-provider-vscode). For a Chutes-native terminal coding agent, see [Chutes Build](https://github.com/TheStreamCode/chutes-build).
+
 ## Support
 
 Ask setup and usage questions in
