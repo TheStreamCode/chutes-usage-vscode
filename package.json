@@ -152,7 +152,7 @@
     "@types/vscode": "1.103.0",
     "@vscode/codicons": "^0.0.45",
     "@vscode/vsce": "^4.1.1",
-    "typescript": "^7.0.0"
+    "typescript": "^7.1.2"
   },
   "allowScripts": {
     "@vscode/vsce-sign@2.0.9": true,
