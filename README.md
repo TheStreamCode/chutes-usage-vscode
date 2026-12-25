@@ -149,7 +149,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). Pull requests must pass the required C
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). Trademark and provider notices are in [`NOTICE`](NOTICE).
+MIT — see [`LICENSE`](LICENSE). Trademark and provider notices are in [`NOTICE`](NOTICE) and [`TRADEMARKS.md`](TRADEMARKS.md).
 
 ---
 
